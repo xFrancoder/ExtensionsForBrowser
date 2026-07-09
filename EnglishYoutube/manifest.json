@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Highlight English",
+  "version": "1.0",
+  "description": "Highlights the English language option in YouTube subtitles.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
